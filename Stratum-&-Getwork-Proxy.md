@@ -1,1 +1,0 @@
-Stratum & Getwork Proxy
