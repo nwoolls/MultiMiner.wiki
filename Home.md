@@ -17,3 +17,4 @@ http://issues.multiminerapp.com
 * Discussion: http://talk.multiminerapp.com
 * Issues: http://issues.multiminerapp.com
 * Readme: http://readme.multiminerapp.com
+* Wiki: http://help.multiminerapp.com
