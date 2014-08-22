@@ -1,3 +1,5 @@
+![MultiMiner Logo](https://github.com/nwoolls/MultiMiner/raw/master/Screenshots/Logo%20Large.png "MultiMiner Logo")
+
 ### Welcome to MultiMiner Help
 
 Use the sidebar on the right to navigate the various topics featured on this wiki.
