@@ -1,4 +1,4 @@
-### Welcome to the MultiMiner wiki
+### Welcome to MultiMiner Help
 
 Use the sidebar on the right to navigate the various topics featured on this wiki.
 
