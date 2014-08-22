@@ -1,1 +1,5 @@
-Installation
+# Windows
+
+# Linux
+
+# Mac OS X
