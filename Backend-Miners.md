@@ -2,9 +2,11 @@
 
 MultiMiner uses a set of command-line miners on the backend in order to provide both hardware scanning and the the mining implementation.
 
+These backend miners are _automatically_ downloaded and kept up-to-date by MultiMiner.
+
 ## BFGMiner
 
-BFGMiner is the primary backend miner for MultiMiner. When you run MultiMiner for the first time, BFGMiner will automatically be installed.
+[BFGMiner](https://github.com/luke-jr/bfgminer) is the primary backend miner for MultiMiner. When you run MultiMiner for the first time, BFGMiner will automatically be installed.
 
 BFGMiner provides the hardware scanning feature found in MultiMiner, discovering available devices for mining including ASICs, FPGAs, GPUs, and CPUs.
 
@@ -16,8 +18,8 @@ Finally, BFGMiner is also the default Scrypt backend miner.
 
 A variety of backend GPU miners are supported out-of-the-box by MultiMiner, including:
 
-* SGMiner (including AZN fork)
-* SPH-SGMiner (including LB fork)
-* MaxcoinCGMiner
+* [SGMiner](https://github.com/sgminer-dev/sgminer) (including AZN [fork](https://github.com/aznboy84/sgminer))
+* [SPH-SGMiner](https://github.com/prettyhatemachine/sph-sgminer) (including LB [fork](https://github.com/lasybear/sph-sgminer_x11mod))
+* [MaxcoinCGMiner](https://github.com/Max-Coin/cgminer)
 
 Additionally, the user can add any additional miner backend by simply copying it to a new folder under the MultiMiner\Miners directory.
