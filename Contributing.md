@@ -17,15 +17,19 @@ The source code for MultiMiner is structured in such a way that makes it easy to
 The source on GitHub also includes a simple [example](https://github.com/nwoolls/MultiMiner/tree/master/MultiMiner.Example) that illustrates the basic functionality such as mining and monitoring progress.
 
 ```
-    //download and install the latest version of bfgminer
-    const string executablePath = @"D:\bfgminer\";
-    const string executableName = "bfgminer.exe";
+//download and install the latest version of BFGMiner
+const string executablePath = @"D:\bfgminer\";
+const string executableName = "bfgminer.exe";
+const string userAgent = "MultiMiner/V3-Example";
 
-    Console.WriteLine("Downloading and installing {0} from {1} to the directory {2}",
-        executableName, Xgminer.Installer.GetMinerDownloadRoot(), executablePath);
+//download and install bfgminer from MultiMinerApp.com
+List<AvailableMiner> availableMiners = AvailableMiners.GetAvailableMiners(userAgent);
+AvailableMiner bfgminer = availableMiners.Single(am => am.Name.Equals(MinerNames.BFGMiner, StringComparison.OrdinalIgnoreCase));
 
-    //download and install bfgminer from the official website
-    Xgminer.Installer.InstallMiner(executablePath);
+Console.WriteLine("Downloading and installing {0} from {1} to the directory {2}",
+    executableName, new Uri(bfgminer.Url).Authority, executablePath);
+
+MinerInstaller.InstallMiner(userAgent, bfgminer, executablePath);
 ```
 
 <img src="http://www.multiminerapp.com/Images/Screens/MultiMiner%20Example.png" width="600" >
