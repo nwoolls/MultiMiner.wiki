@@ -9,3 +9,13 @@ The wizard walks the user through downloading dependencies such as BFGMiner, cho
 ![](https://raw.githubusercontent.com/nwoolls/MultiMiner/master/Screenshots/Downloading%20and%20Installing%20Bfgminer.png)
 
 The wizard is designed to help the new miner get up-and-going but is totally optional. All of the options within the Getting Started wizard can be accessed using the toolbar and context menus within the main application.
+
+## Context Menus
+
+If you right-click on a specific device within the MultiMiner interface you will be presented with a context menu listing your configured crypto coins.
+
+![](https://raw.githubusercontent.com/nwoolls/MultiMiner/master/Screenshots/Device%20Context%20Menu.png)
+
+If you right-click anywhere else within the MultiMiner interface you will be presented a context menu with access to frequently used features of the program.
+
+![](https://github.com/nwoolls/MultiMiner/blob/master/Screenshots/App%20Context%20Menu.png)
