@@ -1,1 +1,31 @@
-Contributing
+# Contribute to MultiMiner Development
+
+MultiMiner is an Open Source project with a permissive [MIT](https://github.com/nwoolls/MultiMiner/blob/master/LICENSE) license. Whether helping with features, bugs, or documentation, forking and contributing to MultiMiner is always welcome and encouraged.
+
+The [source code](http://source.multiminerapp.com/) for MultiMiner is publicly available and regularly updated. You can download and compile the source code for MultiMiner using any of the following free tools:
+
+* [Visual Studio Express for Desktop](http://www.visualstudio.com/products/visual-studio-express-vs)
+* [Xamarin Studio](https://xamarin.com/studio)
+* [MonoDevelop 4.0](http://monodevelop.com/)
+
+<img src="http://www.multiminerapp.com/Images/Screens/Development%20-%20Collage.png" width="600" >
+
+# MultiMiner Source Code
+
+The source code for MultiMiner is structured in such a way that makes it easy to use and re-use for other projects.
+
+The source on GitHub also includes a simple example that illustrates the basic functionality such as mining and monitoring mining progress.
+
+```
+    //download and install the latest version of bfgminer
+    const string executablePath = @"D:\bfgminer\";
+    const string executableName = "bfgminer.exe";
+
+    Console.WriteLine("Downloading and installing {0} from {1} to the directory {2}",
+        executableName, Xgminer.Installer.GetMinerDownloadRoot(), executablePath);
+
+    //download and install bfgminer from the official website
+    Xgminer.Installer.InstallMiner(executablePath);
+```
+
+<img src="http://www.multiminerapp.com/Images/Screens/MultiMiner%20Example.png" width="600" >
