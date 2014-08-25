@@ -11,7 +11,7 @@ and more.
 
 ![](https://raw.githubusercontent.com/nwoolls/MultiMiner/master/Screenshots/Notifications.png)
 
-Notifications can be dismissed individually or all-at-once using the respective [X] buttons pictured above. In addition, some notifications carry links to additional details seen as globe icons (again pictured above).
+Notifications can be dismissed individually using their respective [X] buttons pictured above. In addition, some notifications carry links to additional details seen as globe icons (again pictured above).
 
 ## Remote Notifications
 
