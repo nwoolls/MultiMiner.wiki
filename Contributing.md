@@ -1,4 +1,4 @@
-# Contribute to MultiMiner Development
+# Contribute to Development
 
 MultiMiner is an Open Source project with a permissive [MIT](https://github.com/nwoolls/MultiMiner/blob/master/LICENSE) license. Whether helping with features, bugs, or documentation, forking and contributing to MultiMiner is always welcome and encouraged.
 
@@ -10,11 +10,11 @@ The [source code](http://source.multiminerapp.com/) for MultiMiner is publicly a
 
 <img src="http://www.multiminerapp.com/Images/Screens/Development%20-%20Collage.png" width="600" >
 
-# MultiMiner Source Code
+# Source Code
 
 The source code for MultiMiner is structured in such a way that makes it easy to use and re-use for other projects.
 
-The source on GitHub also includes a simple example that illustrates the basic functionality such as mining and monitoring mining progress.
+The source on GitHub also includes a simple [example](https://github.com/nwoolls/MultiMiner/tree/master/MultiMiner.Example) that illustrates the basic functionality such as mining and monitoring progress.
 
 ```
     //download and install the latest version of bfgminer
