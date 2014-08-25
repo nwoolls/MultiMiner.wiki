@@ -29,7 +29,9 @@ _Required_ for **Windows**
 
 For Linux, Mac OS X and Windows, the USB CDC (communications device class) driver built into the OS will be used for the ASIC.
 
-However, on Windows an .INF file tailored for the USB details of the device must be used in order to install the OS CDC driver. In addition, these .INF files are unsigned, which means you'll need to jump through ever increasing hoops on newer releases of Windows to install the .INF file.
+However, on Windows an .INF file tailored for the device must be used in order to install the OS CDC driver. In addition, these .INF files are unsigned, which means you'll need to take additional steps on newer releases of Windows to install the .INF file.
+
+[Example](https://www.google.com/search?q=windows+8+install+unsigned+driver) instructions for Windows 8
 
 [Download](https://www.dropbox.com/s/w06b7nj1f07lv29/Windows_ASIC_CDC_Drivers.zip?dl=0) the .INF files from [Nate Woolls](https://github.com/nwoolls)
 
