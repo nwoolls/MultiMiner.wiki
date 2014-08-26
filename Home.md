@@ -11,6 +11,7 @@ Use the sidebar on the right to navigate the various topics featured on this wik
 * [Installation](https://github.com/nwoolls/MultiMiner/wiki/Installation)
 * [Getting Started](https://github.com/nwoolls/MultiMiner/wiki/Getting-Started)
 * [Remote Management](https://github.com/nwoolls/MultiMiner/wiki/Remote-Management)
+* [Network Devices](https://github.com/nwoolls/MultiMiner/wiki/Network-Devices)
 * [Contributing](https://github.com/nwoolls/MultiMiner/wiki/Contributing)
 
 If you have any questions, join in on the BitcoinTalk forum thread:
