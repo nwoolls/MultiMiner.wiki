@@ -23,3 +23,4 @@ Additionally, by using [MobileMiner](http://mobileminerapp.com) along with the o
 
 ![](https://raw.githubusercontent.com/nwoolls/MultiMiner/master/Screenshots/Push%20Notifications.png)
 
+<img src="https://raw.githubusercontent.com/nwoolls/MultiMiner/master/Screenshots/MobileMiner%20-%20MultiMiner%20Notifications.png" alt="Windows Setup Wizard" height="450" >
