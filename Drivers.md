@@ -50,9 +50,9 @@ For Linux, Mac OS X and Windows, the LibUSB / WinUSB driver will be used for the
 
 However, on Windows a utility must be used to associate the driver with the USB device.
 
-* HashBuster Micro
-
 [Download](http://zadig.akeo.ie) the utility from [Pete Batard](http://pete.akeo.ie/)
+
+* HashBuster Micro
 
 ## OS USB / HID Driver
 
