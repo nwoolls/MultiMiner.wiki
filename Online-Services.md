@@ -1,6 +1,6 @@
 # Online Services
 
-MultiMiner features deep support and integration with online crypto-currency services.
+MultiMiner features excellent support and integration with online crypto-currency services.
 
 ## MobileMiner
 
