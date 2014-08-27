@@ -6,10 +6,10 @@ By enabling the optional [Perks](https://github.com/nwoolls/MultiMiner/wiki/Perk
 
 To enable Remoting:
 
-* Click the Perks toolbar button
-* Place a check next to Enable perks
-* Place a check next to Enable MultiMiner Remoting
-* Optionally specify the same password on all PCs
+1. Click the Perks toolbar button
+2. Place a check next to Enable perks
+3. Place a check next to Enable MultiMiner Remoting
+4. Optionally specify the same password on all PCs
 
 ![](https://raw.githubusercontent.com/nwoolls/MultiMiner/master/Screenshots/Configure%20Perks.png)
 
