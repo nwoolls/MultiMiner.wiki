@@ -8,7 +8,7 @@ By enabling the [Perks](https://github.com/nwoolls/MultiMiner/wiki/Perks) in Mul
 
 To enable and configure Stratum proxy settings:
 
-* Click the Settings toolbar button
-* Click Advanced miner settings
+1. Click the Settings toolbar button
+2. Click Advanced miner settings
 
 <img src="https://raw.githubusercontent.com/nwoolls/MultiMiner/master/Screenshots/Advanced%20Miner%20Settings.png" alt="Windows Setup Wizard" height="450" >
