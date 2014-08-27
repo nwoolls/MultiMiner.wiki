@@ -14,18 +14,18 @@ You can easily import and export mining pools from MultiMiner in XML format, mak
 
 To import:
 
-* Click the Pools toolbar button
-* Click the Import toolbar button
-* Browse to and select a CoinConfigurations.xml file
+1. Click the Pools toolbar button
+2. Click the Import toolbar button
+3. Browse to and select a CoinConfigurations.xml file
 
 Crypto coin and pool settings will be imported and merged from the XML file (existing configurations will _not_ be deleted).
 
 To export:
 
-* Click the Pools toolbar button
-* Click the drop down arrow next to Import
-* Click the Export menu item
-* Browse to and select a location for the CoinConfigurations.xml file
+1. Click the Pools toolbar button
+2. Click the drop down arrow next to Import
+3. Click the Export menu item
+4. Browse to and select a location for the CoinConfigurations.xml file
 
 ## Advanced Settings
 
