@@ -1,1 +1,22 @@
-GPU Algorithms
+# GPU Algorithms
+
+MultiMiner ships with support for numerous GPU algorithms out-of-the-box including:
+
+* Scrypt
+* Scrypt-N
+* Scrypt-Jane
+* Keccak
+* Groestl
+* Quark
+* X11, X13, X14, and X15
+
+More importantly, the user can easily add support for any algorithm by providing a compatible backend miner.
+
+To configure GPU algorithms:
+
+1. Click the Settings toolbar button
+2. Click Advanced miner settings
+3. Click Advanced GPU miner settings
+
+![](https://raw.githubusercontent.com/nwoolls/MultiMiner/master/Screenshots/Configure%20GPU%20Miner%20Settings.png)
+
