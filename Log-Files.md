@@ -14,4 +14,4 @@ To customize settings related to log files as well as revealing where log files 
 1. Click the Settings toolbar button
 2. Click Advanced application settings
 
-![](https://raw.githubusercontent.com/nwoolls/MultiMiner/master/Screenshots/Configure%20Advanced%20Settings.png)
+<img src="https://raw.githubusercontent.com/nwoolls/MultiMiner/master/Screenshots/Configure%20Advanced%20Settings.png" alt="Windows Setup Wizard" height="350" >
