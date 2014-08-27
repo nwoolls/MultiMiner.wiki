@@ -8,6 +8,25 @@ Mine pools are broken down by individual [crypto coins](https://github.com/nwool
 
 Each crypto coin configuration can have multiple mining pools defined. These pools will be used in order based on a fail-over strategy: if the first pool is down the second will be used and so on. You can use the arrow buttons to adjust the order of pools.
 
+## Import and Export
+
+You can easily import and export mining pools from MultiMiner in XML format, making sharing settings simple.
+
+To import:
+
+* Click the Pools toolbar button
+* Click the Import toolbar button
+* Browse to and select a CoinConfigurations.xml file
+
+Crypto coin and pool settings will be imported and merged from the XML file (existing configurations will _not_ be deleted).
+
+To export:
+
+* Click the Pools toolbar button
+* Click the drop down arrow next to Import
+* Click the Export menu item
+* Browse to and select a location for the CoinConfigurations.xml file
+
 ## Advanced Settings
 
 * **Pool arguments**: arguments passed to the [backend miner](https://github.com/nwoolls/MultiMiner/wiki/Backend-Miners) when this _pool_ is used
