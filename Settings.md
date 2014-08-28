@@ -103,3 +103,10 @@ To customize advanced settings related online service integration:
 2. Click Advanced service settings
 
 ![](https://raw.githubusercontent.com/nwoolls/MultiMiner/master/Screenshots/Configure%20Service%20Settings.png)
+
+* **Check Coin API every X**: Adjust the interval used to check the preferred Coin API - helpful in minimizing API usage for paid APIs such as CoinWarz.com
+* **Suggest X coins**: Optionally notify the user of [crypto coins](https://github.com/nwoolls/MultiMiner/wiki/Crypto-Coins) that are not currently configured and are advantageous based on current settings
+* **Enable (MobileMiner) remote management**: In addition to monitoring, allow secure starting, stopping, restarting, and pool / coin switching using MobileMiner
+* **Push MultiMiner notifications**: Push [notifications](https://github.com/nwoolls/MultiMiner/wiki/Notifications) in MultiMiner up to MobileMiner allowing them to be viewed via email and smart phone notifications
+* **Use HTTPS**: Use HTTPS to communicate with the MobileMiner API
+* **Display API error notifications**: Display any API errors using the unobtrusive notifications in MultiMiner
