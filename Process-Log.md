@@ -1,5 +1,5 @@
 # Process Log
 
-## Under Construction
+The Process Log pane can be accessed using the application [context menu](https://github.com/nwoolls/MultiMiner/wiki/Getting-Started#application-menu).
 
 ![](https://raw.githubusercontent.com/nwoolls/MultiMiner/master/Screenshots/Process%20Log%20Pane.png)
