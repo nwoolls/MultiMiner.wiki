@@ -79,6 +79,12 @@ To customize advanced settings related specifically to GPU mining:
 
 ![](https://raw.githubusercontent.com/nwoolls/MultiMiner/master/Screenshots/Configure%20GPU%20Miner%20Settings.png)
 
+* **Algorithms**: A list of the [GPU algorithms](https://github.com/nwoolls/MultiMiner/wiki/GPU-Algorithms) supported by MultiMiner - double-click to rename (cannot rename or remove built-in algorithms)
+* **Miner**: The [backend miner](https://github.com/nwoolls/MultiMiner/wiki/Backend-Miners) that will be launched by MultiMiner for the selected GPU algorithm
+* **Kernel arguments**: The algorithm / kernel arguments that will be passed to the specified backend miner when the selected algorithm is mined
+* **Disable GPU mining**: Disable GPU mining entirely
+* **Terminate GPU miners**: Instead of gracefully quitting GPU miners, terminate the process (works around rare issues with BSODs)
+
 ## Online Service Settings
 
 ![](https://raw.githubusercontent.com/nwoolls/MultiMiner/master/Screenshots/Service%20Settings%20Group.png)
