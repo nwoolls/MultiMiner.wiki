@@ -2,15 +2,27 @@
 
 You can access the settings in MultiMiner by clicking the Settings toolbar button.
 
-The settings in MultiMiner are broken down into three groups:
-
-* Application - settings related to application behavior
-* Miner - settings related to crypto coin mining
-* Online Services - settings related to integration with online services
-
 ![](https://raw.githubusercontent.com/nwoolls/MultiMiner/master/Screenshots/Settings.png)
 
-## Advanced Settings
+The settings in MultiMiner are broken down into three groups:
+
+* **Application**: settings related to application behavior
+* **Miner**: settings related to crypto coin [mining](https://github.com/nwoolls/MultiMiner/wiki/Backend-Miners)
+* **Online Services**: settings related to integration with [online services](https://github.com/nwoolls/MultiMiner/wiki/Online-Services)
+
+## Application Settings
+
+![](https://raw.githubusercontent.com/nwoolls/MultiMiner/master/Screenshots/Application%20Settings%20Group.png)
+
+* **Launch when you log in to Windows**\*: MultiMiner will be launched after the user logs into Windows
+* **Start the app minimized**: MultiMiner will be minimized to the task bar when it is launched
+* **Minimize to the notification area**\*: MultiMiner will be hidden when minimized, displaying an icon in the Windows [notification area](http://en.wikipedia.org/wiki/Notification_area)
+* **Begin mining when the app starts**: Mining will begin automatically after the app is launched
+* **Delay mining by X seconds**: If the user opts to begin mining on startup, delaying mining may allow additional device initialization if the PC has recently be (re)booted
+
+\* Windows only
+
+### Advanced Application Settings
 
 To customize advanced settings related to application behavior (as revealing where configuration files are stored):
 
@@ -21,8 +33,26 @@ To customize advanced settings related to application behavior (as revealing whe
 
 ## Miner Settings
 
+![](https://raw.githubusercontent.com/nwoolls/MultiMiner/master/Screenshots/Miner%20Settings%20Group.png)
+
+### Advanced Miner Settings
+
+To customize advanced settings related crypto coin mining:
+
+1. Click the Settings toolbar button
+2. Click Advanced miner settings
+
 ![](https://raw.githubusercontent.com/nwoolls/MultiMiner/master/Screenshots/Advanced%20Miner%20Settings.png)
 
-## Service Settings
+## Online Service Settings
+
+![](https://raw.githubusercontent.com/nwoolls/MultiMiner/master/Screenshots/Service%20Settings%20Group.png)
+
+### Advanced Service Settings
+
+To customize advanced settings related online service integration:
+
+1. Click the Settings toolbar button
+2. Click Advanced service settings
 
 ![](https://raw.githubusercontent.com/nwoolls/MultiMiner/master/Screenshots/Configure%20Service%20Settings.png)
