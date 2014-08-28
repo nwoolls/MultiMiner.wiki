@@ -58,6 +58,17 @@ To customize advanced settings related crypto coin mining:
 
 ![](https://raw.githubusercontent.com/nwoolls/MultiMiner/master/Screenshots/Advanced%20Miner%20Settings.png)
 
+* **Restart miners every X**: MultiMiner will automatically restart mining on the given interval (for instance to work around problem hardware)
+* **Set Dynamic Intensity based on computer use**: Automatically detect when the computer is in-use and enable Dynamic Intensity for mining (and disable once the computer is idle)
+* **Arguments - Algorithm**: Specify arguments, per-algorithm, that will be passed along to [backend miners](https://github.com/nwoolls/MultiMiner/wiki/Backend-Miners)
+* **Arguments - Hardware scan**: Specify arguments that will be passed to BFGMiner when scanning for hardware
+* **Disable USB probing**: Disable the (sometimes invasive) probing of USB devices during hardware scan
+* **API Starting port**: Specify the [RPC API](https://github.com/luke-jr/bfgminer/blob/bfgminer/README.RPC) starting port that will be used when MultiMiner launches backend miners (each additional miner will have the port incremented by one), allowing users to make assumptions about available miner APIs
+* **Permitted IPs**: Allow additional IPs to access the RPC API of the backend miners that are launched by MultiMiner
+* **Enable stratum proxy**: Enable the [Stratum Proxy](https://github.com/nwoolls/MultiMiner/wiki/Stratum-Proxy) feature allowing other miners to connect to MultiMiner as though it were a pool
+* **Getwork port**: The port that Getwork miners should use to connect to the Stratum Proxy
+* **Stratum port**: The port that Stratum miners should use to connect to the Stratum Proxy
+
 ### Advanced GPU Miner Settings
 
 To customize advanced settings related specifically to GPU mining:
