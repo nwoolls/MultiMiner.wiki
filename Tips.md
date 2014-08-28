@@ -1,4 +1,4 @@
-# Tips
+# Tips & Tricks
 
 * Double-click a device (quickly) to view its details
 * Double-click a device (slowly) to rename it
