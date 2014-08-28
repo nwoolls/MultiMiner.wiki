@@ -89,6 +89,12 @@ To customize advanced settings related specifically to GPU mining:
 
 ![](https://raw.githubusercontent.com/nwoolls/MultiMiner/master/Screenshots/Service%20Settings%20Group.png)
 
+* **Prefer coin API**: MultiMiner supports pulling [profitability information](https://github.com/nwoolls/MultiMiner/wiki/Online-Services) from both CoinWarz.com and CoinChoose.com and will automatically fail-over if one API is down - this setting allows the user to specify which API should be the primary source
+* **CoinWarz key**: Specify an API key (required for CoinWarz) - click the link to request a key
+* **Enable MobileMiner monitoring**: Enable remote monitoring and management on browsers and smart phones using [MobileMiner](https://github.com/nwoolls/MultiMiner/wiki/Remote-Management#mobileminer)
+* **Email address**: The email address used to request your MobileMiner application key
+* **App key (free)**: The MobileMiner application key sent to the registered email address - click the link to [request a key](http://web.mobileminerapp.com) for **free**
+
 ### Advanced Service Settings
 
 To customize advanced settings related online service integration:
