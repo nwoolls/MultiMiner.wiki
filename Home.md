@@ -2,7 +2,7 @@
 
 ### Welcome to MultiMiner Help
 
-MultiMiner is a Free, Open Source, Cross Platform application that lets you mine with **Any Miner**, **Any Where**, on **Any Device**.
+MultiMiner is a Free, Open Source, Cross Platform application that lets you mine crypto coins with **Any Miner**, **Any Where**, on **Any Device**.
 
 Use the sidebar on the right to navigate the various topics featured on this wiki.
 
