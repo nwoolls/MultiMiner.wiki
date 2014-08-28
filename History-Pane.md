@@ -1,4 +1,4 @@
-# History
+# History Pane
 
 ## Under Construction
 
