@@ -58,6 +58,16 @@ To customize advanced settings related crypto coin mining:
 
 ![](https://raw.githubusercontent.com/nwoolls/MultiMiner/master/Screenshots/Advanced%20Miner%20Settings.png)
 
+### Advanced GPU Miner Settings
+
+To customize advanced settings related specifically to GPU mining:
+
+1. Click the Settings toolbar button
+2. Click Advanced miner settings
+3. Click Advanced GPU miner settings
+
+![](https://raw.githubusercontent.com/nwoolls/MultiMiner/master/Screenshots/Configure%20GPU%20Miner%20Settings.png)
+
 ## Online Service Settings
 
 ![](https://raw.githubusercontent.com/nwoolls/MultiMiner/master/Screenshots/Service%20Settings%20Group.png)
