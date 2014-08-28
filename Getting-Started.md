@@ -12,10 +12,20 @@ The wizard is designed to help the new miner get up-and-going but is totally opt
 
 ## Context Menus
 
+### Device Menu
+
 If you right-click on a specific device within the MultiMiner interface you will be presented with a context menu listing your configured crypto coins.
 
 ![](https://raw.githubusercontent.com/nwoolls/MultiMiner/master/Screenshots/Device%20Context%20Menu.png)
 
+### Application Menu
+
 If you right-click anywhere else within the MultiMiner interface you will be presented a context menu with access to frequently used features of the program.
 
 ![](https://github.com/nwoolls/MultiMiner/blob/master/Screenshots/App%20Context%20Menu.png)
+
+Additionally the right-click context menu gives you access to:
+
+* The [History Pane](https://github.com/nwoolls/MultiMiner/wiki/History-Pane)
+* The [API Monitor](https://github.com/nwoolls/MultiMiner/wiki/API-Monitor)
+* And the [Process Log](https://github.com/nwoolls/MultiMiner/wiki/Process-Log)
