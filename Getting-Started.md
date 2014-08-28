@@ -27,5 +27,5 @@ If you right-click anywhere else within the MultiMiner interface you will be pre
 Additionally the right-click context menu gives you access to:
 
 * The [History Pane](https://github.com/nwoolls/MultiMiner/wiki/History-Pane)
-* The [API Monitor](https://github.com/nwoolls/MultiMiner/wiki/API-Monitor)
-* And the [Process Log](https://github.com/nwoolls/MultiMiner/wiki/Process-Log)
+* The [Process Log](https://github.com/nwoolls/MultiMiner/wiki/Process-Log)
+* And the [API Monitor](https://github.com/nwoolls/MultiMiner/wiki/API-Monitor)
