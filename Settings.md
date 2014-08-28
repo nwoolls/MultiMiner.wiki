@@ -44,6 +44,11 @@ To customize advanced settings related to application behavior (as revealing whe
 
 ![](https://raw.githubusercontent.com/nwoolls/MultiMiner/master/Screenshots/Miner%20Settings%20Group.png)
 
+* **Restart suspect miners**: MultiMiner will automatically restart [backend miners](https://github.com/nwoolls/MultiMiner/wiki/Backend-Miners) that have sick devices, dead devices, devices with zero hashrate, devices with sub-par hash-rates and devices that have stopped accepting shares (information about why the miner was restarted is logged in the [Process Log](https://github.com/nwoolls/MultiMiner/wiki/Process-Log))
+* **Detect orphaned miners**: MultiMiner will detect backend miners on startup that it does not know about and prompt the user before closing them
+* **Check for updates**: MultiMiner will automatically check for [updates](https://github.com/nwoolls/MultiMiner/wiki/Upgrading) to backend miners before [notifying](https://github.com/nwoolls/MultiMiner/wiki/Notifications) the user
+* **Priority**: MultiMiner will use the specified priority when launching the backend miner process
+
 ### Advanced Miner Settings
 
 To customize advanced settings related crypto coin mining:
