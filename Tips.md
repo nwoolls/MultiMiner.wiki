@@ -5,3 +5,5 @@
 * Right-click the column headers to show / hide columns
 * Click the Utility column header to toggle between Utility and Work Utility
 * Click the Daily column header to toggle between crypto currency and USD
+* Right-click entries in the [Process Log](https://github.com/nwoolls/MultiMiner/wiki/Process-Log) to launch backend miners externally (mining must be stopped)
+* Right-click the column headers on the [Process Log](https://github.com/nwoolls/MultiMiner/wiki/Process-Log), [API Monitor](https://github.com/nwoolls/MultiMiner/wiki/API-Monitor), or [History Pane](https://github.com/nwoolls/MultiMiner/wiki/History-Pane) to easily open the corresponding JSON log file
