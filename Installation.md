@@ -41,7 +41,7 @@ The installer runs without needing admin rights and does not install to Program 
 3. Download and extract the __.app__.zip file at the [GitHub Releases page][12]
 4. Launch MultiMiner.app to get started
 
-MultiMiner will automatically download redistributable binaries of bfgminer from the [Xgminer-OSX][13] project.
+MultiMiner will automatically download redistributable binaries of BFGMiner from the [Xgminer-OSX][13] project.
 
 <img src="https://github.com/nwoolls/MultiMiner/raw/master/Screenshots/Main%20Screen%20-%20OS%20X.png" alt="Main Screen - OS X" height="350" >
 
