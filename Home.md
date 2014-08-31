@@ -13,7 +13,7 @@ Use the sidebar on the right to navigate the various topics featured on this wik
 * [Remote Management](https://github.com/nwoolls/MultiMiner/wiki/Remote-Management)
 * [Network Devices](https://github.com/nwoolls/MultiMiner/wiki/Network-Devices)
 * [Contributing](https://github.com/nwoolls/MultiMiner/wiki/Contributing)
-* [Tips & Tricks](https://github.com/nwoolls/MultiMiner/wiki/Tips)
+* [Tips & Tricks](https://github.com/nwoolls/MultiMiner/wiki/Tips-&-Tricks)
 
 If you have any questions, join in on the BitcoinTalk forum thread:
 
