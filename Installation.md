@@ -37,7 +37,7 @@ The installer runs without needing admin rights and does not install to Program 
 # Mac OS X
 
 1. Install Xquartz available [here][7]
-2. Install the latest version of [Mono][8]
+2. Install the latest version of [Mono][8] for Mac OS X
 3. Download and extract the __.app__.zip file at the [GitHub Releases page][12]
 4. Launch MultiMiner.app to get started
 
