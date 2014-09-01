@@ -22,4 +22,4 @@ A variety of backend GPU miners are supported out-of-the-box by MultiMiner, incl
 * [SPH-SGMiner](https://github.com/prettyhatemachine/sph-sgminer) (including LB [fork](https://github.com/lasybear/sph-sgminer_x11mod))
 * [MaxcoinCGMiner](https://github.com/Max-Coin/cgminer)
 
-Additionally, the user can add any additional miner backend by simply copying it to a new folder under the MultiMiner\Miners directory.
+Additionally, the user can add any additional miner backend by simply copying it to a new folder under the MultiMiner\Miners directory. Afterward the miner will be available in the [GPU Miner Settings](https://github.com/nwoolls/MultiMiner/wiki/Settings#advanced-gpu-miner-settings) dialog.
