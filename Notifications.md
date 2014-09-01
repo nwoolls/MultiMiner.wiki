@@ -4,7 +4,7 @@ MultiMiner displays unobtrusive notifications for events such as:
 
 * Tips for new users
 * Available miner upgrades
-* Suggested crypto coins
+* Suggested [crypto coins](https://github.com/nwoolls/MultiMiner/wiki/Crypto-Coins)
 * Non-fatal errors
 
 and more.
