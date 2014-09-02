@@ -15,8 +15,8 @@ More importantly, the user can easily add support for any algorithm by providing
 
 To configure GPU algorithms:
 
-1. Click the Settings toolbar button
-2. Click Advanced miner settings
-3. Click Advanced GPU miner settings
+1. Click the [Settings](https://github.com/nwoolls/MultiMiner/wiki/Settings) toolbar button
+2. Click [Advanced miner settings](https://github.com/nwoolls/MultiMiner/wiki/Settings#advanced-miner-settings)
+3. Click [Advanced GPU miner settings](https://github.com/nwoolls/MultiMiner/wiki/Settings#advanced-gpu-miner-settings)
 
 ![](https://raw.githubusercontent.com/nwoolls/MultiMiner/master/Screenshots/Configure%20GPU%20Miner%20Settings.png)
