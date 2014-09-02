@@ -11,7 +11,7 @@ In addition, MultiMiner will optionally roll-over log file and keep a customizab
 
 To customize settings related to log files as well as revealing where log files are stored:
 
-1. Click the Settings toolbar button
-2. Click Advanced application settings
+1. Click the [Settings](https://github.com/nwoolls/MultiMiner/wiki/Settings) toolbar button
+2. Click [Advanced application settings](https://github.com/nwoolls/MultiMiner/wiki/Settings#advanced-application-settings)
 
 <img src="https://raw.githubusercontent.com/nwoolls/MultiMiner/master/Screenshots/Configure%20Advanced%20Settings.png" alt="Windows Setup Wizard" height="350" >
