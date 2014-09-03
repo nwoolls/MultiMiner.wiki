@@ -2,6 +2,8 @@
 
 Perks are optional, non-essential features in MultiMiner that are nice-to-have but require a donation to the author(s).
 
+You can configure perks using the Perks toolbar button.
+
 ![](https://raw.githubusercontent.com/nwoolls/MultiMiner/master/Screenshots/Configure%20Perks.png)
 
 By donating a minimum of 1% of mining power to the MultiMiner author(s) the user gains access to features such as:
