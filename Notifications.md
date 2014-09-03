@@ -17,8 +17,8 @@ Notifications can be dismissed individually using their respective [X] buttons p
 
 Additionally, by using [MobileMiner](http://mobileminerapp.com) along with the option to push MultiMiner notifications, you can receive notifications via email and / or your smart phone.
 
-1. Click the Settings toolbar button
-2. Click Advanced service settings
+1. Click the [Settings](https://github.com/nwoolls/MultiMiner/wiki/Settings) toolbar button
+2. Click [Advanced service settings](https://github.com/nwoolls/MultiMiner/wiki/Settings#advanced-service-settings)
 3. Place a check next to Push MultiMiner notifications
 
 ![](https://raw.githubusercontent.com/nwoolls/MultiMiner/master/Screenshots/Push%20Notifications.png)
