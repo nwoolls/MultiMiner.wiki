@@ -22,6 +22,6 @@ With [Perks](https://github.com/nwoolls/MultiMiner/wiki/Perks) enabled, MultiMin
 
 To configure settings for online services:
 
-* Click the Settings toolbar button
+* Click the [Settings](https://github.com/nwoolls/MultiMiner/wiki/Settings) toolbar button
 
 <img src="https://raw.githubusercontent.com/nwoolls/MultiMiner/master/Screenshots/Settings.png" alt="Main Screen - OS X" height="450" >
