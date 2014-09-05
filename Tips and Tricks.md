@@ -1,6 +1,6 @@
 # Tips & Tricks
 
-* Double-click a device (quickly) to view its details
+* Double-click a device (quickly) to view its [details](https://github.com/nwoolls/MultiMiner/wiki/Getting-Started#details-pane)
 * Double-click a device (slowly) to rename it
 * Right-click the column headers to show / hide columns
 * Click the **Utility** column header to toggle between Utility and Work Utility
