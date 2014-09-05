@@ -10,6 +10,18 @@ The wizard walks the user through downloading dependencies such as BFGMiner, cho
 
 The wizard is designed to help the new miner get up-and-going but is totally optional. All of the options within the Getting Started wizard can be accessed using the toolbar and context menus within the main application.
 
+## Details Pane
+
+Double-clicking on any of the devices listed in MultiMiner will display the Details Pane on the right.
+
+![](https://raw.githubusercontent.com/nwoolls/MultiMiner/master/Screenshots/Details%20Pane.png)
+
+The Details Pane shows details for the selected device and the currently mining pool.
+
+If the device is a [Network Device](https://github.com/nwoolls/MultiMiner/wiki/Network-Devices), the Details Pane also shows the individual workers on the Network Device as well as a link to the device's admin page.
+
+If the device is a [Stratum Proxy](https://github.com/nwoolls/MultiMiner/wiki/Stratum-Proxy#stratum-proxy), the Details Pane shows the individual works using the proxy as well as the proxy's Getwork and Stratum URIs.
+
 ## Context Menus
 
 ### Device Menu
