@@ -12,7 +12,7 @@ The [source code](http://source.multiminerapp.com/) for MultiMiner is publicly a
 
 # Source Code
 
-The source code for MultiMiner is structured in such a way that makes it easy to use and re-use for other projects.
+The source code for MultiMiner is structured in such a way that makes it easy to use and [re-use](https://github.com/nwoolls/MultiMiner/wiki/Contributing#libraries) for other projects.
 
 The source on GitHub also includes a simple [example](https://github.com/nwoolls/MultiMiner/tree/master/MultiMiner.Example) that illustrates the basic functionality such as mining and monitoring progress.
 
