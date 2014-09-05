@@ -33,3 +33,17 @@ MinerInstaller.InstallMiner(userAgent, bfgminer, executablePath);
 ```
 
 <img src="http://www.multiminerapp.com/Images/Screens/MultiMiner%20Example.png" width="600" >
+
+## Libraries
+
+Specific examples of re-usable libraries available with MultiMiner include:
+
+* [Coinbase.com API](https://github.com/nwoolls/MultiMiner/tree/master/MultiMiner.Coinbase)
+* [CoinWarz.com API](https://github.com/nwoolls/MultiMiner/tree/master/MultiMiner.CoinWarz)
+* [CoinChoose.com API](https://github.com/nwoolls/MultiMiner/tree/master/MultiMiner.CoinChoose)
+* [MobileMiner API](https://github.com/nwoolls/MultiMiner/tree/master/MultiMiner.MobileMiner)
+* [BFGMiner/CGMiner RPC API](https://github.com/nwoolls/MultiMiner/tree/master/MultiMiner.Xgminer.Api)
+* [BFGMiner/CGMiner Network Discovery](https://github.com/nwoolls/MultiMiner/tree/master/MultiMiner.Xgminer.Discovery)
+* [Cross-Platform Utilities](https://github.com/nwoolls/MultiMiner/tree/master/MultiMiner.Utility)
+
+These assemblies are Cross-Platform using Mono and testing on Windows, Linux and OS X. They are also compatible with Microsoft .NET 3.5 and up.
