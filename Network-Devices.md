@@ -4,6 +4,8 @@ MultiMiner has excellent support for both local devices (such as USB ASICs and G
 
 Network devices are standalone miners that have built in controllers: light-weight PCs with their own ethernet adapters.
 
+![](https://raw.githubusercontent.com/nwoolls/MultiMiner/master/Screenshots/Network%20Devices.png)
+
 Examples of such miners (in no particular order or preference) are:
 
 * AntMiner S1 / S3
@@ -12,8 +14,6 @@ Examples of such miners (in no particular order or preference) are:
 * Raspberry Pi controllers (Hashra, Minera, MinePeon)
 
 MultiMiner is the first and only miner to offer _no-touch_ monitoring and management of network devices. There are quite literally _no steps_ to take in MultiMiner in order to monitor other miners on your network. MultiMiner will automatically discover such devices and display them in their own group on the main screen.
-
-![](https://raw.githubusercontent.com/nwoolls/MultiMiner/master/Screenshots/Network%20Devices.png)
 
 ## Network Device Configuration
 
