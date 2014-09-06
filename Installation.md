@@ -45,6 +45,16 @@ MultiMiner will automatically download redistributable binaries of BFGMiner from
 
 <img src="https://github.com/nwoolls/MultiMiner/raw/master/Screenshots/Main%20Screen%20-%20OS%20X.png" alt="Main Screen - OS X" height="350" >
 
+## Troubleshooting
+
+Note that it takes time for the X Window system to start on OS X. The first run of MultiMiner also downloads BFGMiner and scans for hardware.
+
+If you are having trouble launching or using MultiMiner on OS X, you can get detailed information by either launching Console.app or:
+
+1. Launch Terminal.app
+2. Type: ```cd ~/MultiMiner.app/Content/Resources``` (assuming it is on your desktop)
+3. Type: ```mono MultiMiner.Win.exe``` and press Return
+
 # Generic Mono Installation
 
 1. Download and extract the zip file at the [GitHub Releases page][12]
