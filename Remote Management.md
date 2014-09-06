@@ -2,7 +2,7 @@
 
 ## MultiMiner Remoting
 
-By enabling the optional [Perks](https://github.com/nwoolls/MultiMiner/wiki/Perks) in MultiMiner the user gains access to MultiMiner Remoting.
+By enabling the optional [Perks](https://github.com/nwoolls/MultiMiner/wiki/Perks) in MultiMiner the user gains access to **MultiMiner Remoting**.
 
 Once MultiMiner Remoting is enabled, all PCs running MultiMiner will be capable of monitoring and managing any other PC running MultiMiner, as if the user were physically at the target PC. There are _no_ additional applications to install or run and PCs will automatically discover each other.
 
