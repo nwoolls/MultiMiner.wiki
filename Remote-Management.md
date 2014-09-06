@@ -10,7 +10,7 @@ Once MultiMiner Remoting is enabled, all PCs running MultiMiner will be capable 
 
 Remoting also enables you to:
 
-* Upgrade MultiMiner and backend miners on app PCs on your network with one click
+* Upgrade MultiMiner and backend miners on all PCs on your network with one click
 * Change the coins being mined across all PCs on your network
 * Configure and apply mining settings across all PCs on your network
 * And more...
