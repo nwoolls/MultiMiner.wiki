@@ -4,16 +4,7 @@
 
 By enabling the optional [Perks](https://github.com/nwoolls/MultiMiner/wiki/Perks) in MultiMiner the user gains access to MultiMiner Remoting.
 
-To enable Remoting:
-
-1. Click the [Perks](https://github.com/nwoolls/MultiMiner/wiki/Perks) toolbar button
-2. Place a check next to Enable perks
-3. Place a check next to Enable MultiMiner Remoting
-4. Optionally specify the same password on all PCs
-
-![](https://raw.githubusercontent.com/nwoolls/MultiMiner/master/Screenshots/Configure%20Perks.png)
-
-Once MultiMiner Remoting is enabled, all PCs running MultiMiner will be capable of monitoring and managing any other PC running MultiMiner, as if the user were physically connected to the target PC. There are _no_ additional applications to install or run and PCs will automatically discover each other.
+Once MultiMiner Remoting is enabled, all PCs running MultiMiner will be capable of monitoring and managing any other PC running MultiMiner, as if the user were physically at the target PC. There are _no_ additional applications to install or run and PCs will automatically discover each other.
 
 <img src="https://raw.githubusercontent.com/nwoolls/MultiMiner/master/Screenshots/MultiMiner%20Remoting.png"  height="450" >
 
@@ -23,6 +14,15 @@ Remoting also enables you to:
 * Change the coins being mined across all PCs on your network
 * Configure and apply mining settings across all PCs on your network
 * And more...
+
+To enable Remoting:
+
+1. Click the [Perks](https://github.com/nwoolls/MultiMiner/wiki/Perks) toolbar button
+2. Place a check next to Enable perks
+3. Place a check next to Enable MultiMiner Remoting
+4. Optionally specify the same password on all PCs
+
+![](https://raw.githubusercontent.com/nwoolls/MultiMiner/master/Screenshots/Configure%20Perks.png)
 
 ## MobileMiner
 
