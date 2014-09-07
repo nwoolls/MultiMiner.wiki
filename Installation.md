@@ -52,7 +52,7 @@ Note that it takes time for the X Window system to start on OS X. The first run 
 If you are having trouble launching or using MultiMiner on OS X, you can get detailed information by either launching Console.app or:
 
 1. Launch Terminal.app
-2. Type: ```cd ~/MultiMiner.app/Content/Resources``` (assuming it is on your desktop)
+2. Type: ```cd ~/Desktop/MultiMiner.app/Content/Resources``` (assuming MultiMiner.app is on your desktop)
 3. Type: ```mono MultiMiner.Win.exe``` and press Return
 
 # Generic Mono Installation
