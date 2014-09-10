@@ -28,6 +28,17 @@ You should consult the documentation that came with your particular ASIC to dete
 3. Modify the api_allow argument to read option api_allow 'W:127.0.0.1,W:192.168.0.0/24' (for a 192.168.0.1-[based](http://en.wikipedia.org/wiki/Classless_Inter-Domain_Routing) network)
 4. Restart the S1 (e.g. using sudo reboot)
 
+### AntMiner S3
+
+In addition to the steps listed above for the S1:
+
+1. SSH into the AntMiner (user/password: root/root)
+2. Edit /etc/init.d/cgminer
+3. Locate the line beginning with ```PARAMS=``` and change it accordingly: ```PARAMS="$AOPTIONS $POOL1 $POOL2 $POOL3 $_pb $_ow $_bec --api-listen --api-allow $_aa --bitmain-checkn2diff --bitmain-hwerror --queue 4096"```
+4. Restart the S3 (e.g. using sudo reboot)
+
+The specific change is from ```--api-network``` to ```--api-allow $_aa``` (thanks to [kano](https://bitcointalk.org/index.php?topic=28402.msg8767981#msg8767981) for discovering).
+
 ### MinePeon
 
 1. Access the MinePeon admin website
