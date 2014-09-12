@@ -50,3 +50,18 @@ The specific change is from ```--api-network``` to ```--api-allow $_aa``` (thank
 ### RockMiner R3-Box
 
 No additional steps are necessary for the R3-Box (and potentially other standalone RockMiner devices). Simply plug in your R3-Box and start mining and MultiMiner will discover your device within minutes.
+
+### BTC Gardens
+
+It is not currently possible to monitor BTC Gardens devices with any software that relies on the DEVS RPC API call. The fork of CGMiner found on BTC Gardens ASICs do not respond properly to this call, as seen below.
+
+```
+pi@raspberrypi ~ $ echo -n "devs" | netcat W.X.Y.Z 4028
+STATUS=E,When=1410482156,Code=10,Msg=No ,Description=cgminer 4.3.3|
+```
+
+The ```Code=10``` above means that the BTC Gardens fork of CGMiner is returning No Devices when queried:
+
+https://github.com/ckolivas/cgminer/blob/master/api.c#L314
+
+Until / unless this is fixed, BTC Gardens ASICs will continue to have issues with any monitoring systems that use the DEVS RPC API call, including MultiMiner.
