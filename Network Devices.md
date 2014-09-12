@@ -53,7 +53,7 @@ No additional steps are necessary for the R3-Box (and potentially other standalo
 
 ### BTC Gardens
 
-It is not currently possible to monitor BTC Gardens devices with any software that relies on the DEVS [RPC API](https://github.com/ckolivas/cgminer/blob/master/API-README) call. The fork of CGMiner found on BTC Gardens ASICs does not respond properly to this call, as seen below.
+It is not currently possible to monitor BTC Gardens devices with any software that relies on the _DEVS_ [RPC API](https://github.com/ckolivas/cgminer/blob/master/API-README) call. The fork of CGMiner found on BTC Gardens ASICs does not respond properly to this call, as seen below.
 
 ```
 pi@raspberrypi ~ $ echo -n "devs" | netcat W.X.Y.Z 4028
@@ -64,4 +64,4 @@ The ```Code=10``` above means that the BTC Gardens fork of CGMiner is returning 
 
 https://github.com/ckolivas/cgminer/blob/master/api.c#L314
 
-Until / unless this is fixed, BTC Gardens ASICs will continue to have issues with any monitoring systems that use the DEVS RPC API call, including MultiMiner.
+Until / unless this is fixed, BTC Gardens ASICs will continue to have issues with any monitoring systems that use the _DEVS_ RPC API call, including MultiMiner.
