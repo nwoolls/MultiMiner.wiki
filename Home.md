@@ -10,8 +10,9 @@ Use the sidebar on the right to navigate the various topics featured on this wik
 
 * [Installation](https://github.com/nwoolls/MultiMiner/wiki/Installation)
 * [Getting Started](https://github.com/nwoolls/MultiMiner/wiki/Getting-Started)
-* [Remote Management](https://github.com/nwoolls/MultiMiner/wiki/Remote-Management)
+* [Local Devices](https://github.com/nwoolls/MultiMiner/wiki/Local-Devices)
 * [Network Devices](https://github.com/nwoolls/MultiMiner/wiki/Network-Devices)
+* [Remote Management](https://github.com/nwoolls/MultiMiner/wiki/Remote-Management)
 * [Contributing](https://github.com/nwoolls/MultiMiner/wiki/Contributing)
 * [Tips & Tricks](https://github.com/nwoolls/MultiMiner/wiki/Tips-and-Tricks)
 
