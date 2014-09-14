@@ -2,6 +2,8 @@
 
 MultiMiner supports a wide variety of local devices (such as USB ASICs and GPUs) by using [BFGMiner](https://github.com/nwoolls/MultiMiner/wiki/Backend-Miners#bfgminer) as a [backend miner](https://github.com/nwoolls/MultiMiner/wiki/Backend-Miners) for detecting hardware.
 
+You will need to ensure you have the right [system drivers](https://github.com/nwoolls/MultiMiner/wiki/Drivers) installed depending on the Operating System you are running.
+
 ## Scan Hardware
 
 MultiMiner will automatically scan your system for local devices the first time it is run.
@@ -19,7 +21,9 @@ You can configure how hardware is scanned in the [Advanced Miner Settings](https
 
 ## Troubleshooting
 
-MultiMiner logs both the arguments passed to BFGMiner as well as the output when scanning for mining hardware. These log files are stored in the OS-specific temporary directory.
+First, ensure you have the right [system drivers](https://github.com/nwoolls/MultiMiner/wiki/Drivers) installed for your Operating System.
+
+If you are still having trouble, MultiMiner logs both the arguments passed to BFGMiner as well as the output when scanning for mining hardware. These log files are stored in the OS-specific temporary directory.
 
 ### Windows
 
