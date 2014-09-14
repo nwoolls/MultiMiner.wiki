@@ -2,7 +2,7 @@
 
 MultiMiner supports a wide variety of local devices (such as USB ASICs and GPUs) by using [BFGMiner](https://github.com/nwoolls/MultiMiner/wiki/Backend-Miners#bfgminer) as a [backend miner](https://github.com/nwoolls/MultiMiner/wiki/Backend-Miners) for detecting hardware.
 
-You will need to ensure you have the right [system drivers](https://github.com/nwoolls/MultiMiner/wiki/Drivers) installed depending on the Operating System you are running.
+Note you will need to install the right [system drivers](https://github.com/nwoolls/MultiMiner/wiki/Drivers) for the Operating System you are running.
 
 ## Scan Hardware
 
