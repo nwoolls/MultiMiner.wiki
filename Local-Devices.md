@@ -26,7 +26,7 @@ MultiMiner logs both the arguments passed to BFGMiner as well as the output when
 1. Launch Windows Explorer
 2. Enter the following into the Address bar: ```%temp%```
 3. Press _Return_
-4. Navigate to the latest .log files and double-click
+4. Navigate to the latest ListDevices .log files and double-click
 
 ![](https://raw.githubusercontent.com/nwoolls/MultiMiner/master/Screenshots/List%20Devices%20Log%20-%20Windows.png)
 
