@@ -1,6 +1,6 @@
 # Network Devices
 
-MultiMiner has excellent support for both local devices (such as USB ASICs and GPUs) as well as network devices.
+MultiMiner has excellent support for both [local devices](https://github.com/nwoolls/MultiMiner/wiki/Local-Devices) (such as USB ASICs and GPUs) as well as network devices.
 
 Network devices are standalone miners that have built in controllers: light-weight PCs with their own ethernet adapters.
 
