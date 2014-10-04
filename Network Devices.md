@@ -51,6 +51,13 @@ The specific change is from ```--api-network``` to ```--api-allow $_aa``` (thank
 
 No additional steps are necessary for the R3-Box (and potentially other standalone RockMiner devices). Simply plug in your R3-Box and start mining and MultiMiner will discover your device within minutes.
 
+### Spondoolies SP30 / 31 / 35
+
+1. SSH into the SP30 (user/password: root/root)
+2. Edit /etc/cgminer.conf (e.g. using [vi](http://www.dummies.com/how-to/content/how-to-edit-files-with-vi.html))
+3. Modify the api_allow argument to read "api-allow":"W:127.0.0.1,W:192.168.0.0/24" (for a 192.168.0.1-[based](http://en.wikipedia.org/wiki/Classless_Inter-Domain_Routing) network)
+4. Restart MinerGate / reboot the SP30 (e.g. using sudo reboot)
+
 ### BTC Gardens
 
 It is not currently possible to monitor BTC Garden devices with any software that relies on the _DEVS_ [RPC API](https://github.com/ckolivas/cgminer/blob/master/API-README) call. The fork of CGMiner found on BTC Gardens ASICs does not respond properly to this call, as seen below.
