@@ -22,6 +22,7 @@ _Required_ for **Windows** & **Mac OS X**
 [Download](http://www.ftdichip.com/Drivers/VCP.htm) the driver from FTDI Ltd
 
 * DualMiner
+* BFL ASICs
 
 ## OS / Custom CDC Driver
 
