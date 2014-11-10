@@ -25,7 +25,7 @@ You should consult the documentation that came with your particular ASIC to dete
 
 1. SSH into the AntMiner (user/password: root/root)
 2. Edit /etc/config/cgminer (e.g. using [vi](http://www.dummies.com/how-to/content/how-to-edit-files-with-vi.html))
-3. Modify the api_allow argument to read option api_allow 'W:127.0.0.1,W:192.168.0.0/24' (for a 192.168.0.1-[based](http://en.wikipedia.org/wiki/Classless_Inter-Domain_Routing) network)
+3. Modify the api_allow argument to read option api_allow 'W:127.0.0.1,W:192.168.0.1/24' (for a 192.168.0.1-[based](http://en.wikipedia.org/wiki/Classless_Inter-Domain_Routing) network)
 4. Restart the S1 (e.g. using sudo reboot)
 
 ### AntMiner S3
@@ -43,7 +43,7 @@ The specific change is from ```--api-network``` to ```--api-allow $_aa``` (thank
 
 1. Access the MinePeon admin website
 2. Click Settings
-3. Under Miner Startup Settings, append the following: --api-listen --api-allow W:127.0.0.1,W:192.168.0.0/24 (for a 192.168.0.1-based network)
+3. Under Miner Startup Settings, append the following: --api-listen --api-allow W:127.0.0.1,W:192.168.0.1/24 (for a 192.168.0.1-based network)
 4. Click Save
 5. Click Status, then Restart Miner
 
@@ -55,7 +55,7 @@ No additional steps are necessary for the R3-Box (and potentially other standalo
 
 1. SSH into the SP30 (user/password: root/root)
 2. Edit /etc/cgminer.conf (e.g. using [vi](http://www.dummies.com/how-to/content/how-to-edit-files-with-vi.html))
-3. Modify the api_allow argument to read "api-allow":"W:127.0.0.1,W:192.168.0.0/24" (for a 192.168.0.1-[based](http://en.wikipedia.org/wiki/Classless_Inter-Domain_Routing) network)
+3. Modify the api_allow argument to read "api-allow":"W:127.0.0.1,W:192.168.0.1/24" (for a 192.168.0.1-[based](http://en.wikipedia.org/wiki/Classless_Inter-Domain_Routing) network)
 4. Restart MinerGate / reboot the SP30 (e.g. using sudo reboot)
 
 ### BTC Gardens
@@ -72,3 +72,10 @@ The ```Code=10``` above means that the BTC Garden fork of CGMiner is returning _
 https://github.com/ckolivas/cgminer/blob/master/api.c#L314
 
 Until / unless this is fixed, BTC Garden ASICs will continue to have issues with any monitoring systems that use the _DEVS_ RPC API call, including MultiMiner.
+
+### KnC Titan
+
+1. SSH into the Titan (user/password: pi/admin)
+2. Edit /home/pi/knc-asic/RPI_system/[bfgminer.sh](https://raw.githubusercontent.com/KnCMiner/knc-asic/master/RPi_system/bfgminer.sh) (e.g. using [vi](http://www.dummies.com/how-to/content/how-to-edit-files-with-vi.html))
+3. Modify the start-stop-daemon argument to read --api-allow="W:127.0.0.1/24,W:192.168.0.1/24" (for a 192.168.0.1-[based](http://en.wikipedia.org/wiki/Classless_Inter-Domain_Routing) network)
+4. Restart the KnC Titan from the web UI or SSH (e.g. using sudo reboot)
