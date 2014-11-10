@@ -58,6 +58,13 @@ No additional steps are necessary for the R3-Box (and potentially other standalo
 3. Modify the api_allow argument to read "api-allow":"W:127.0.0.1,W:192.168.0.1/24" (for a 192.168.0.1-[based](http://en.wikipedia.org/wiki/Classless_Inter-Domain_Routing) network)
 4. Restart MinerGate / reboot the SP30 (e.g. using sudo reboot)
 
+### KnC Titan
+
+1. SSH into the Titan (user/password: pi/admin)
+2. Edit /home/pi/knc-asic/RPI_system/[bfgminer.sh](https://raw.githubusercontent.com/KnCMiner/knc-asic/master/RPi_system/bfgminer.sh) (e.g. using [vi](http://www.dummies.com/how-to/content/how-to-edit-files-with-vi.html))
+3. Modify the start-stop-daemon argument to read --api-allow="W:127.0.0.1/24,W:192.168.0.1/24" (for a 192.168.0.1-[based](http://en.wikipedia.org/wiki/Classless_Inter-Domain_Routing) network)
+4. Restart the KnC Titan from the web UI or SSH (e.g. using sudo reboot)
+
 ### BTC Gardens
 
 It is not currently possible to monitor BTC Garden devices with any software that relies on the _DEVS_ [RPC API](https://github.com/ckolivas/cgminer/blob/master/API-README) call. The fork of CGMiner found on BTC Gardens ASICs does not respond properly to this call, as seen below.
@@ -72,10 +79,3 @@ The ```Code=10``` above means that the BTC Garden fork of CGMiner is returning _
 https://github.com/ckolivas/cgminer/blob/master/api.c#L314
 
 Until / unless this is fixed, BTC Garden ASICs will continue to have issues with any monitoring systems that use the _DEVS_ RPC API call, including MultiMiner.
-
-### KnC Titan
-
-1. SSH into the Titan (user/password: pi/admin)
-2. Edit /home/pi/knc-asic/RPI_system/[bfgminer.sh](https://raw.githubusercontent.com/KnCMiner/knc-asic/master/RPi_system/bfgminer.sh) (e.g. using [vi](http://www.dummies.com/how-to/content/how-to-edit-files-with-vi.html))
-3. Modify the start-stop-daemon argument to read --api-allow="W:127.0.0.1/24,W:192.168.0.1/24" (for a 192.168.0.1-[based](http://en.wikipedia.org/wiki/Classless_Inter-Domain_Routing) network)
-4. Restart the KnC Titan from the web UI or SSH (e.g. using sudo reboot)
