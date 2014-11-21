@@ -61,7 +61,7 @@ No additional steps are necessary for the R3-Box (and potentially other standalo
 ### KnC Titan
 
 1. SSH into the Titan (user/password: pi/admin)
-2. Edit /home/pi/knc-asic/RPI_system/[bfgminer.sh](https://raw.githubusercontent.com/KnCMiner/knc-asic/master/RPi_system/bfgminer.sh) (e.g. using [vi](http://www.dummies.com/how-to/content/how-to-edit-files-with-vi.html))
+2. Edit /home/pi/knc-asic/RPi_system/[bfgminer.sh](https://raw.githubusercontent.com/KnCMiner/knc-asic/master/RPi_system/bfgminer.sh) (e.g. using [vi](http://www.dummies.com/how-to/content/how-to-edit-files-with-vi.html))
 3. Modify the start-stop-daemon argument to read --api-allow="W:127.0.0.1/24,W:192.168.0.1/24" (for a 192.168.0.1-[based](http://en.wikipedia.org/wiki/Classless_Inter-Domain_Routing) network)
 4. Restart the KnC Titan from the web UI or SSH (e.g. using sudo reboot)
 
