@@ -12,3 +12,5 @@ To enable and configure Stratum proxy settings:
 2. Click [Advanced miner settings](https://github.com/nwoolls/MultiMiner/wiki/Settings#advanced-miner-settings)
 
 <img src="https://raw.githubusercontent.com/nwoolls/MultiMiner/master/Screenshots/Advanced%20Miner%20Settings.png" alt="Windows Setup Wizard" height="450" >
+
+**Note** that once your proxy settings are configured you will need to click Scan Hardware in the [application context menu](https://github.com/nwoolls/MultiMiner/wiki/Getting-Started#application-menu) to discover / display new virtual devices.
