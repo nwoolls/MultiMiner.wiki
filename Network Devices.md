@@ -2,6 +2,12 @@
 
 MultiMiner has excellent support for both [local devices](https://github.com/nwoolls/MultiMiner/wiki/Local-Devices) (such as USB ASICs and GPUs) as well as network devices.
 
+* Start / Stop / Restart Mining
+* Switch pools
+* Reboot device(s)
+* Execute commands remotely via SSH
+* Multi-select supported - the above actions can be executed on all of your networked ASICs
+
 Network devices are standalone miners that have built in controllers: light-weight PCs with their own ethernet adapters.
 
 ![](https://raw.githubusercontent.com/nwoolls/MultiMiner/master/Screenshots/Network%20Devices.png)
