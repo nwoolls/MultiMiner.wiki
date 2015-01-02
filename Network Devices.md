@@ -30,7 +30,7 @@ You should consult the documentation that came with your particular ASIC to dete
 ### RPC API Test
 You can use the following shell script to test both RPC API access and the sanity of responses on either Linux or OS X:
 
-https://raw.githubusercontent.com/nwoolls/MultiMiner/master/RPC-API-Test/rpc-api-test.sh
+https://github.com/nwoolls/MultiMiner/tree/master/RPC-API-Test
 
 ### AntMiner S1
 
