@@ -59,6 +59,8 @@ To customize advanced settings related crypto coin mining:
 ![](https://raw.githubusercontent.com/nwoolls/MultiMiner/master/Screenshots/Advanced%20Miner%20Settings.png)
 
 * **Restart miners every X**: MultiMiner will automatically restart mining on the given interval (for instance to work around problem hardware)
+* **Restart Network Devices every X**: MultiMiner will automatically restart mining on Network Devices on the given interval
+* **Reboot instead**: Instead of restarting Network Devices on an interval MultiMiner will reboot them via SSH
 * **Set Dynamic Intensity based on computer use**: Automatically detect when the computer is in-use and enable Dynamic Intensity for mining (and disable once the computer is idle)
 * **Arguments - Algorithm**: Specify arguments, per-algorithm, that will be passed along to [backend miners](https://github.com/nwoolls/MultiMiner/wiki/Backend-Miners)
 * **Arguments - Hardware scan**: Specify arguments that will be passed to BFGMiner when scanning for hardware
