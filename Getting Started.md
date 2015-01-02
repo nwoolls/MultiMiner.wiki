@@ -41,9 +41,3 @@ If you right-click on a specific [Network Device](https://github.com/nwoolls/Mul
 If you right-click anywhere else within the MultiMiner interface you will be presented a context menu with access to frequently used features of the program.
 
 ![](https://github.com/nwoolls/MultiMiner/blob/master/Screenshots/App%20Context%20Menu.png)
-
-Additionally the right-click context menu gives you access to:
-
-* The [History Pane](https://github.com/nwoolls/MultiMiner/wiki/History-Pane)
-* The [Process Log](https://github.com/nwoolls/MultiMiner/wiki/Process-Log)
-* And the [API Monitor](https://github.com/nwoolls/MultiMiner/wiki/API-Monitor)
