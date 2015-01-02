@@ -9,4 +9,4 @@ To add a new crypto coin configuration:
 
 ![](https://raw.githubusercontent.com/nwoolls/MultiMiner/master/Screenshots/Choose%20Multipool.png)
 
-As the dialog indicates, if you choose a supported Pool API (such as NiceHash) the Automated Mining Strategies can be used to switch between regular pools and Multipools automatically based on profitability.
+As the dialog indicates, if you choose a supported Pool API (such as [NiceHash](https://www.nicehash.com/)) the [Auto Mining Strategies](https://github.com/nwoolls/MultiMiner/wiki/Auto-Mining-Strategies) can be used to switch between regular pools and Multipools automatically based on profitability.
