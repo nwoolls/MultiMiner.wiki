@@ -32,7 +32,7 @@ If you right-click on a specific device within the MultiMiner interface you will
 
 ### Network Device Menu
 
-If you right-click on a specific [Network Device](https://github.com/nwoolls/MultiMiner/wiki/Network-Devices) you will be presented with a menu allowing you to switch pools, restart mining, and access the device's admin page.
+If you right-click on a specific [Network Device](https://github.com/nwoolls/MultiMiner/wiki/Network-Devices) you will be presented with a menu allowing you to switch pools, start/stop/restart mining, reboot the device and access the device's admin page.
 
 ![](https://raw.githubusercontent.com/nwoolls/MultiMiner/master/Screenshots/Network%20Device%20Context%20Menu.png)
 
