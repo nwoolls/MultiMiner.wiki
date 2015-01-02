@@ -1,8 +1,6 @@
 # Process Log
 
-The Process Log pane can be accessed using the application [context menu](https://github.com/nwoolls/MultiMiner/wiki/Getting-Started#application-menu).
-
-![](https://raw.githubusercontent.com/nwoolls/MultiMiner/master/Screenshots/Process%20Log%20Menu.png)
+The Process Log pane can be accessed using the application Sidebar menu.
 
 The Process Log displays records of [backend miners](https://github.com/nwoolls/MultiMiner/wiki/Backend-Miners) that have been launched, when, and the reason why.
 
