@@ -1,6 +1,6 @@
 # API Monitor
 
-The API Monitor pane can be accessed using the application Sidebar.
+The API Monitor pane can be accessed using the application Sidebar menu.
 
 The API Monitor displays all outgoing [RPC API](https://github.com/luke-jr/bfgminer/blob/bfgminer/README.RPC) calls and their responses.
 
