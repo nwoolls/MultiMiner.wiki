@@ -1,6 +1,6 @@
 # Crypto Coins
 
-Mining [pools](https://github.com/nwoolls/MultiMiner/wiki/Pools) are broken down by individual crypto coins. This allows MultiMiner to retrieve exchange and profitability information for pools.
+Mining [pools](https://github.com/nwoolls/MultiMiner/wiki/Pools) are broken down by individual crypto coins and [Multipools](https://github.com/nwoolls/MultiMiner/wiki/Multipools). This allows MultiMiner to retrieve exchange and profitability information for pools from online sources.
 
 To add a new crypto coin configuration:
 
