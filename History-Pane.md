@@ -1,8 +1,6 @@
 # History Pane
 
-The History pane can be accessed using the application [context menu](https://github.com/nwoolls/MultiMiner/wiki/Getting-Started#application-menu).
-
-![](https://raw.githubusercontent.com/nwoolls/MultiMiner/master/Screenshots/History%20Pane%20Menu.png)
+The History pane can be accessed using the application Sidebar menu.
 
 The History pane displays a running history of [crypto coins](https://github.com/nwoolls/MultiMiner/wiki/Crypto-Coins) mined, their starting and ending price, and more.
 
