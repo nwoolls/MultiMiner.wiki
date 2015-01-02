@@ -8,15 +8,23 @@ MultiMiner offers first class support for the [MobileMiner API](http://www.mobil
 
 ## CoinWarz
 
-The [CoinWarz API](http://www.coinwarz.com/v1/api/documentation) is one of the two online sources for crypto coin profitability information supported by MultiMiner. While the information currently supports more algorithms than CoinChoose, API access also carries a cost after a free trial.
+The [CoinWarz API](http://www.coinwarz.com/v1/api/documentation) is one of the online sources for crypto coin profitability information supported by MultiMiner. While the information currently supports more algorithms than CoinChoose, API access also carries a cost after a free trial.
+
+## WhatMine
+
+The [WhatMine API](http://whatmine.com/api.php) is another of the online sources for profitability information in MultiMiner. As with CoinWarz the WhatMine API carries a cost for making API calls.
 
 ## CoinChoose
 
-The [CoinWarz API](http://www.coinchoose.com/api.php?base=BTC) is the second online sources for crypto coin profitability information supported by MultiMiner. The information is not quite as broad or deep as CoinWarz, but API access is free, making it the default choice for MultiMiner.
+The [CoinWarz API](http://www.coinchoose.com/api.php?base=BTC) is another online source for crypto coin profitability information supported by MultiMiner. The information is not quite as broad or deep as CoinWarz, but API access is free, making it the default choice for MultiMiner.
 
-## Coinbase
+## WhatToMine
 
-With [Perks](https://github.com/nwoolls/MultiMiner/wiki/Perks) enabled, MultiMiner will automatically pull USD exchange rate information from the [Coinbase API](https://coinbase.com/docs/api/overview), displaying real time rates and income for mined crypto coins.
+The [WhatToMine API](https://www.whattomine.com/) is another online source for profitability in MultiMiner. This profitability site and API is newer than the others but, like CoinChoose, is free to use.
+
+## Blockchain.info
+
+With [Perks](https://github.com/nwoolls/MultiMiner/wiki/Perks) enabled, MultiMiner will automatically pull exchange rate information from the [Blockchain.info API](https://blockchain.info/api), displaying real time rates and income for mined crypto coins *in your own local currency*.
 
 ## Settings
 
