@@ -27,6 +27,11 @@ Many network devices require some degree of configuration in order to permit mon
 
 You should consult the documentation that came with your particular ASIC to determine how to allow RPC API access. We have provided some examples below for simplicity.
 
+### RPC API Test
+You can use the following shell script to test both RPC API access and the sanity of responses on either Linux or OS X:
+
+https://github.com/nwoolls/MultiMiner/tree/master/RPC-API-Test
+
 ### AntMiner S1
 
 1. SSH into the AntMiner (user/password: root/root)
