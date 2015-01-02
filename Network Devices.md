@@ -6,6 +6,7 @@ MultiMiner has excellent support for both [local devices](https://github.com/nwo
 * Switch pools
 * Reboot device(s)
 * Execute commands remotely via SSH
+* Scheduled restarting / rebooting
 * Multi-select supported - actions can be taken on some / all of your networked ASICs
 
 Network devices are standalone miners that have built in controllers: light-weight PCs with their own ethernet adapters.
