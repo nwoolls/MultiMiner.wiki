@@ -1,6 +1,6 @@
 # API Console
 
-The API Console, available from the Advanced Tools menu, is a [REPL](http://en.wikipedia.org/wiki/Read–eval–print_loop) (read-eval-print loop) interface for interacting directly with miners using their [RPC API](https://github.com/ckolivas/cgminer/blob/master/API-README).
+The API Console, available from the Sidebar menu, is a [REPL](http://en.wikipedia.org/wiki/Read–eval–print_loop) (read-eval-print loop) interface for interacting directly with miners using their [RPC API](https://github.com/ckolivas/cgminer/blob/master/API-README).
 
 <img src="https://raw.githubusercontent.com/nwoolls/MultiMiner/master/Screenshots/API%20Console.png" alt="Windows Setup Wizard" height="300" >
 
