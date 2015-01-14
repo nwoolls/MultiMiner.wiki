@@ -6,9 +6,11 @@ MultiMiner ships with support for numerous GPU algorithms out-of-the-box, includ
 * Scrypt
 * Scrypt-N
 * Scrypt-Jane
+* NeoScrypt
 * Keccak
 * Groestl
 * Quark
+* Lyra2RE
 * X11, X13, X14, and X15
 
 More importantly, the user can easily add support for any algorithm by providing a compatible [backend miner](https://github.com/nwoolls/MultiMiner/wiki/Backend-Miners).
