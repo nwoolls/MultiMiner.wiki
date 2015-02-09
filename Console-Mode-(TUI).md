@@ -2,6 +2,8 @@
 
 Beginning with version 4.0, MultiMiner includes not only a GUI but also a first class console mode TUI ([Text-based User Interface](http://en.wikipedia.org/wiki/Text-based_user_interface)).
 
+The MultiMiner TUI was designed to allow the full feature-set of MultiMiner to run on low power ARM-based devices such as the Raspberry Pi and BeagleBone Black, where running X Window and a GUI is less desirable.
+
 You can launch *MultiMiner.TUI.exe* either by double-clicking or from the command line. If you are running on Linux or OS X, launch MultiMiner.TUI.exe with the *Mono* command:
 
 #### Linux
