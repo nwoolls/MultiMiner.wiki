@@ -1,8 +1,8 @@
 # Console Mode (TUI)
 
-Beginning with version 4.0, MultiMiner includes not only a GUI but also a first class console mode TUI (Text-based User Interface).
+Beginning with version 4.0, MultiMiner includes not only a GUI but also a first class console mode TUI ([Text-based User Interface](http://en.wikipedia.org/wiki/Text-based_user_interface)).
 
-You can launch MultiMiner.TUI.exe either by double-clicking or from the command line. If you are running on Linux or OS X, launch MultiMiner.TUI.exe with the Mono command:
+You can launch *MultiMiner.TUI.exe* either by double-clicking or from the command line. If you are running on Linux or OS X, launch MultiMiner.TUI.exe with the *Mono* command:
 
 #### Linux
 
@@ -12,7 +12,7 @@ You can launch MultiMiner.TUI.exe either by double-clicking or from the command 
 
 ```mono ~/MultiMiner.app/Content/Resources/MultiMiner.TUI.exe```
 
-You will be presented with a screen that closely resembles the full GUI of MultiMiner. Both Local and Network Devices are listed on screen with IDs on the left-hand-side to use with commands. In addition, Notifications will be displayed in the lower-right, as in the GUI.
+You will be presented with a screen that closely resembles the full GUI of MultiMiner. Both [Local](https://github.com/nwoolls/MultiMiner/wiki/Local-Devices#local-devices) and [Network Devices](https://github.com/nwoolls/MultiMiner/wiki/Network-Devices#network-devices) are listed on screen with IDs on the left-hand-side to use with commands. In addition, [Notifications](https://github.com/nwoolls/MultiMiner/wiki/Notifications#notifications) will be displayed in the lower-right, as in the GUI.
 
 ![](https://raw.githubusercontent.com/nwoolls/MultiMiner/master/Screenshots/TUI%20Main%20Screen.png)
 
