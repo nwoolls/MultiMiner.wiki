@@ -59,7 +59,7 @@ If you are having trouble launching or using MultiMiner on OS X, you can get det
 
 1. Download and extract the zip file at the [GitHub Releases page][12]
 2. Install BFGMiner. For OS X, you can find packages and for doing so [here][5] and instructions for using them [here][6].
-3. Install the latest version of [Mono][8] for your OS. For the BeagleBone black, see [this](http://pingfu.net/programming/troubleshooting/hardware/2014/10/23/mono-debian-package-armhf-beaglebone-black.html) link.
+3. Install the latest version of [Mono][8] for your OS. For the BeagleBone Black, see [this](http://pingfu.net/programming/troubleshooting/hardware/2014/10/23/mono-debian-package-armhf-beaglebone-black.html) link.
 4. Run MultiMiner.TUI.exe using mono:
 
         mono MultiMiner.TUI.exe
