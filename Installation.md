@@ -21,7 +21,7 @@ The installer runs without needing admin rights and does not install to Program 
 
         sudo apt-get install mono-complete
         
-2. Install your chosen mining engine
+2. Install BFGMiner using apt-get
 
         sudo add-apt-repository ppa:unit3/bfgminer
         sudo apt-get update
@@ -55,10 +55,19 @@ If you are having trouble launching or using MultiMiner on OS X, you can get det
 2. Type: ```cd ~/Desktop/MultiMiner.app/Contents/Resources``` (assuming MultiMiner.app is on your desktop)
 3. Type: ```mono MultiMiner.Win.exe``` and press Return
 
+# ARM Installation (BeagleBone, Raspberry Pi)
+
+1. Download and extract the zip file at the [GitHub Releases page][12]
+2. Install BFGMiner. For OS X, you can find packages and for doing so [here][5] and instructions for using them [here][6].
+3. Install the latest version of [Mono][8] for your OS. For the BeagleBone black, see [this](http://pingfu.net/programming/troubleshooting/hardware/2014/10/23/mono-debian-package-armhf-beaglebone-black.html) link.
+4. Run MultiMiner.TUI.exe using mono:
+
+        mono MultiMiner.TUI.exe
+
 # Generic Mono Installation
 
 1. Download and extract the zip file at the [GitHub Releases page][12]
-2. Install bfgminer. For OS X, you can find packages and for doing so [here][5] and instructions for using them [here][6].
+2. Install BFGMiner. For OS X, you can find packages and for doing so [here][5] and instructions for using them [here][6].
 3. Install X11. Under OS X you should install Xquartz available [here][7].
 4. Install the latest version of [Mono][8] for your OS.
 5. Run MultiMiner.Win.exe using mono:
