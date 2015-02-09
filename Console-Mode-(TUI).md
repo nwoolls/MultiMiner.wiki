@@ -4,6 +4,8 @@ Beginning with version 4.0, MultiMiner includes not only a GUI but also a first 
 
 The MultiMiner TUI was designed to allow the full feature-set of MultiMiner to run on low power ARM-based devices such as the Raspberry Pi and BeagleBone Black, where running X Window and a GUI is less desirable.
 
+![](https://raw.githubusercontent.com/nwoolls/MultiMiner/master/Screenshots/TUI%20Main%20Screen.png)
+
 You can launch *MultiMiner.TUI.exe* either by double-clicking or from the command line. If you are running on Linux or OS X, launch MultiMiner.TUI.exe with the *Mono* command:
 
 #### Linux
@@ -15,8 +17,6 @@ You can launch *MultiMiner.TUI.exe* either by double-clicking or from the comman
 ```mono ~/MultiMiner.app/Content/Resources/MultiMiner.TUI.exe```
 
 You will be presented with a screen that closely resembles the full GUI of MultiMiner. Both [Local](https://github.com/nwoolls/MultiMiner/wiki/Local-Devices#local-devices) and [Network Devices](https://github.com/nwoolls/MultiMiner/wiki/Network-Devices#network-devices) are listed on screen with IDs on the left-hand-side to use with commands. In addition, [Notifications](https://github.com/nwoolls/MultiMiner/wiki/Notifications#notifications) will be displayed in the lower-right, as in the GUI.
-
-![](https://raw.githubusercontent.com/nwoolls/MultiMiner/master/Screenshots/TUI%20Main%20Screen.png)
 
 You can type **help** (and press Return) to get command help in the program. The output will be displayed on the REPL screen. 
 
