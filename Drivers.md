@@ -34,7 +34,7 @@ However, on Windows an .INF file tailored for the device must be used in order t
 
 [Example](https://www.google.com/search?q=windows+8+install+unsigned+driver) instructions for Windows 8
 
-[Download](https://www.dropbox.com/s/w06b7nj1f07lv29/Windows_ASIC_CDC_Drivers.zip?dl=0) the .INF files from [Nate Woolls](https://github.com/nwoolls)
+[Download](https://www.dropbox.com/s/c090amv4rt1sfaq/Windows_ASIC_CDC_Drivers.zip?dl=0) the .INF files from [Nate Woolls](https://github.com/nwoolls)
 
 * Hex Fury
 * GridSeed
