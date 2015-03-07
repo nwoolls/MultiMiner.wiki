@@ -22,3 +22,5 @@ To configure GPU algorithms:
 3. Click [Advanced GPU miner settings](https://github.com/nwoolls/MultiMiner/wiki/Settings#advanced-gpu-miner-settings)
 
 ![](https://raw.githubusercontent.com/nwoolls/MultiMiner/master/Screenshots/Configure%20GPU%20Miner%20Settings.png)
+
+**Note** that only forks of CGMiner and BFGMiner are supported as the miner must support their standard [RPC API](https://github.com/ckolivas/cgminer/blob/master/API-README) for communications.
