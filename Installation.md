@@ -30,7 +30,7 @@ The installer runs without needing admin rights and does not install to Program 
 3. Download and extract the .zip file at the [GitHub Releases page][12]
 4. Run MultiMiner.Win.exe using mono:
 
-        mono MultiMiner.Win.exe
+        mono --arch=32 MultiMiner.Win.exe
         
 <img src="https://github.com/nwoolls/MultiMiner/raw/master/Screenshots/Main%20Screen%20-%20Linux.png" alt="Main Screen - Linux" height="350" >
 
@@ -53,7 +53,7 @@ If you are having trouble launching or using MultiMiner on OS X, you can get det
 
 1. Launch Terminal.app
 2. Type: ```cd ~/Desktop/MultiMiner.app/Contents/Resources``` (assuming MultiMiner.app is on your desktop)
-3. Type: ```mono MultiMiner.Win.exe``` and press Return
+3. Type: ```mono --arch=32 MultiMiner.Win.exe``` and press Return
 
 # ARM Installation (BeagleBone, Raspberry Pi)
 
@@ -62,7 +62,7 @@ If you are having trouble launching or using MultiMiner on OS X, you can get det
 3. Install the latest version of [Mono][8] for your OS. For the BeagleBone Black, see [this](http://pingfu.net/programming/troubleshooting/hardware/2014/10/23/mono-debian-package-armhf-beaglebone-black.html) link.
 4. Run MultiMiner.TUI.exe using mono:
 
-        mono MultiMiner.TUI.exe
+        mono --arch=32 MultiMiner.TUI.exe
 
 # Generic Mono Installation
 
@@ -72,7 +72,7 @@ If you are having trouble launching or using MultiMiner on OS X, you can get det
 4. Install the latest version of [Mono][8] for your OS.
 5. Run MultiMiner.Win.exe using mono:
 
-        mono MultiMiner.Win.exe
+        mono --arch=32 MultiMiner.Win.exe
         
 
 [1]: https://github.com/ckolivas/cgminer
