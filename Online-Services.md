@@ -2,10 +2,6 @@
 
 MultiMiner features excellent support and integration with online crypto-currency services.
 
-## MobileMiner
-
-MultiMiner offers first class support for the [MobileMiner API](http://www.mobileminerapp.com/#api). Support for [MobileMiner](http://www.mobileminerapp.com) means that the user can monitor and manage all of her rigs in a single, powerful interface from anywhere, on any [browser](http://web.mobileminerapp.com) or [smart phone](http://www.mobileminerapp.com/#apps).
-
 ## CoinWarz
 
 The [CoinWarz API](http://www.coinwarz.com/v1/api/documentation) is one of the online sources for crypto coin profitability information supported by MultiMiner. While the information currently supports more algorithms than CoinChoose, API access also carries a cost after a free trial.
