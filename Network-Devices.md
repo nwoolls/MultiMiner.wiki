@@ -92,3 +92,25 @@ The ```Code=10``` above means that the BTC Garden fork of CGMiner is returning _
 https://github.com/ckolivas/cgminer/blob/master/api.c#L314
 
 Until / unless this is fixed, BTC Garden ASICs will continue to have issues with any monitoring systems that use the _DEVS_ RPC API call, including MultiMiner.
+
+## Troubleshooting
+
+First, refer to the above topics.
+
+Specifically ensure your miners are configured properly and that the `RPC-API-Test` succeeds. There are also options under *Advanced Application Settings* for determining what subnets are scanned:
+
+* https://github.com/nwoolls/MultiMiner/wiki/Settings#advanced-application-settings
+
+You can also manually edit `NetworkDevicesConfiguration.xml` in the settings folder (`%appdata%\MultiMiner` on Windows, `~/.config/MultiMiner/` otherwise) to add / update entries with the format:
+
+```
+  <NetworkDevice>
+    <IPAddress>W.X.Y.Z</IPAddress>
+    <Port>4028</Port>
+    <Sticky>true</Sticky>
+    <Hidden>false</Hidden>
+    <RecentCommands />
+  </NetworkDevice>
+```
+
+If the devices still do not show, the likely cause is timeout due to latency.
