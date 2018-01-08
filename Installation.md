@@ -23,7 +23,6 @@ The installer runs without needing admin rights and does not install to Program 
         
 2. Install BFGMiner using apt-get
 
-        sudo add-apt-repository ppa:unit3/bfgminer
         sudo apt-get update
         sudo apt-get install bfgminer
         
