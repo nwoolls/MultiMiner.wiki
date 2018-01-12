@@ -27,6 +27,7 @@ http://issues.multiminerapp.com
 ### Resources
 
 * Homepage: http://multiminerapp.com
+* Downloads: http://downloads.multiminerapp.com
 * Discussion: http://talk.multiminerapp.com
 * Issues: http://issues.multiminerapp.com
 * Readme: http://readme.multiminerapp.com
