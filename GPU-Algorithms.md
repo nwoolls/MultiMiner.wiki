@@ -4,6 +4,9 @@ MultiMiner ships with support for numerous GPU algorithms out-of-the-box, includ
 
 * SHA-256
 * Scrypt
+* Ethash
+* Equihash
+* CryptoNight
 * Scrypt-N
 * Scrypt-Jane
 * NeoScrypt
@@ -23,4 +26,4 @@ To configure GPU algorithms:
 
 ![](https://raw.githubusercontent.com/nwoolls/MultiMiner/master/Screenshots/Configure%20GPU%20Miner%20Settings.png)
 
-**Note** that only forks of CGMiner and BFGMiner are supported as the miner must support their standard [RPC API](https://github.com/ckolivas/cgminer/blob/master/API-README) for communications.
+**Note** that only forks of CGMiner, BFGMiner, and SGMiner are supported as the miner must support their standard [RPC API](https://github.com/ckolivas/cgminer/blob/master/API-README) for communications.
