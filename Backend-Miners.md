@@ -20,8 +20,9 @@ A variety of backend GPU miners are supported out-of-the-box by MultiMiner, incl
 
 * [SGMiner](https://github.com/sgminer-dev/sgminer) (including AZN [fork](https://github.com/aznboy84/sgminer))
 * [SPH-SGMiner](https://github.com/prettyhatemachine/sph-sgminer) (including LB [fork](https://github.com/lasybear/sph-sgminer_x11mod))
+* [SGMiner-GM](https://github.com/genesismining/sgminer-gm)
 * [MaxcoinCGMiner](https://github.com/Max-Coin/cgminer)
 
-Additionally, the user can add any additional miner backend by simply copying it to a new folder under the MultiMiner\Miners directory. Afterward the miner will be available in the [GPU Miner Settings](https://github.com/nwoolls/MultiMiner/wiki/Settings#advanced-gpu-miner-settings) dialog.
+Additionally, the user can add any additional miner backend by simply copying it to a new folder under the `MultiMiner\Miners` directory. Afterward the miner will be available in the [GPU Miner Settings](https://github.com/nwoolls/MultiMiner/wiki/Settings#advanced-gpu-miner-settings) dialog.
 
-**Note** that only forks of CGMiner and BFGMiner are supported as the miner must support their standard [RPC API](https://github.com/ckolivas/cgminer/blob/master/API-README) for communications.
+**Note** that only forks of CGMiner, BFGMiner, and SGMiner are supported as the miner must support their standard [RPC API](https://github.com/ckolivas/cgminer/blob/master/API-README) for communications.
