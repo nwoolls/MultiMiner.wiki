@@ -38,8 +38,10 @@ If you are still having trouble, MultiMiner logs both the arguments passed to BF
 
 1. Launch Terminal.app
 2. Type each line (and press _Return_): 
-```cd $TMPDIR
-ls *ListDevices*log```
+```
+cd $TMPDIR
+ls *ListDevices*log
+```
 3. Type ```open``` and then enter the name of one of the files returned above, pressing _Return_
 
 ![](https://raw.githubusercontent.com/nwoolls/MultiMiner/master/Screenshots/List%20Devices%20Log%20-%20OS%20X.png)
