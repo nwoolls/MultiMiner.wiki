@@ -63,6 +63,8 @@ If you are having trouble launching or using MultiMiner on OS X, you can get det
 
         mono --arch=32 MultiMiner.TUI.exe
 
+![TUI](https://raw.githubusercontent.com/nwoolls/MultiMiner/master/Screenshots/TUI%20Main%20Screen.png)
+
 # Generic Mono Installation
 
 1. Download and extract the zip file at the [GitHub Releases page][12]
