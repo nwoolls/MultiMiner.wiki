@@ -39,9 +39,7 @@ MinerInstaller.InstallMiner(userAgent, bfgminer, executablePath);
 Specific examples of re-usable libraries available with MultiMiner include:
 
 * [Coinbase.com API](https://github.com/nwoolls/MultiMiner/tree/master/MultiMiner.Coinbase)
-* [CoinChoose.com API](https://github.com/nwoolls/MultiMiner/tree/master/MultiMiner.CoinChoose)
 * [CoinWarz.com API](https://github.com/nwoolls/MultiMiner/tree/master/MultiMiner.CoinWarz)
-* [MobileMiner API](https://github.com/nwoolls/MultiMiner/tree/master/MultiMiner.MobileMiner)
 * [NiceHash API](https://github.com/nwoolls/MultiMiner/tree/master/MultiMiner.NiceHash)
 * [BFGMiner/CGMiner RPC API](https://github.com/nwoolls/MultiMiner/tree/master/MultiMiner.Xgminer.Api)
 * [BFGMiner/CGMiner Network Discovery](https://github.com/nwoolls/MultiMiner/tree/master/MultiMiner.Xgminer.Discovery)
