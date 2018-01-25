@@ -4,6 +4,16 @@ Releases of MultiMiner can be downloaded from the GitHub Releases page:
 
 http://releases.multiminerapp.com
 
+### Note on Malware
+
+Depending on your OS and configuration, it is possible (and even likely) that the downloads here may be flagged as *malware* or a *virus*. This is the case with most / all crypto mining software as it is often used in malicious ways.
+
+* https://www.google.com/search?q=crypto+mining+software+flagged+as+malware
+
+While I cannot official advise you to disable anti-malware or anti-virus defenses, it is likely you will need to do so to successfully download and install mining software.
+
+If you have any doubts or questions, you can always download the source code and build it yourself.
+
 # Windows
 
 1. Download and run the installer (.exe) file at the above link and follow the on-screen instructions
