@@ -10,7 +10,7 @@ Depending on your OS and configuration, it is possible (and even likely) that th
 
 * https://www.google.com/search?q=crypto+mining+software+flagged+as+malware
 
-While I cannot official advise you to disable anti-malware or anti-virus defenses, it is likely you will need to do so to successfully download and install mining software.
+While I cannot officially advise you to disable anti-malware or anti-virus defenses, it is likely you will need to do so to successfully download and install mining software.
 
 If you have any doubts or questions, you can always download the source code and build it yourself.
 
