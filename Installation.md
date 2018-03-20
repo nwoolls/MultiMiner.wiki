@@ -22,8 +22,9 @@ If you have any doubts or questions, you can always download the source code and
 
 The installer runs without needing admin rights and does not install to Program Files so as not to be intrusive. However, if you prefer you can use the zip file:
 
-1. Download and extract the .zip file at the [GitHub Releases page][12]
-2. Launch MultiMiner.Win.exe to get started
+1. Download and extract the `MultiMiner-X.Y.Z.zip` file at the [GitHub Releases page][12]
+   * *Not* the `MultiMiner-X.Y.Z.exe` installer, *not* the `MultiMiner-X.Y.Z.app.zip` file, *not* the "Source code" .zip file
+2. Launch `MultiMiner.Win.exe` to get started
 
 # Linux Installation (Debian-Based)
 
@@ -36,7 +37,8 @@ The installer runs without needing admin rights and does not install to Program 
         sudo apt-get update
         sudo apt-get install bfgminer
         
-3. Download and extract the .zip file at the [GitHub Releases page][12]
+3. Download and extract the `MultiMiner-X.Y.Z.zip` file at the [GitHub Releases page][12]
+   * *Not* the `MultiMiner-X.Y.Z.exe` installer, *not* the `MultiMiner-X.Y.Z.app.zip` file, *not* the "Source code" .zip file
 4. Run MultiMiner.Win.exe using mono:
 
         mono --arch=32 MultiMiner.Win.exe
