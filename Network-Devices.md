@@ -52,6 +52,21 @@ In addition to the steps listed above for the S1:
 
 The specific change is from ```--api-network``` to ```--api-allow $_aa``` (thanks to [kano](https://bitcointalk.org/index.php?topic=28402.msg8767981#msg8767981) for discovering).
 
+### AntMiner S9
+
+It is not currently possible to monitor AntMiner S9 devices with any software that relies on the _DEVS_ [RPC API](https://github.com/ckolivas/cgminer/blob/master/API-README) call. The fork of CGMiner found on AntMiner S9 ASICs does not respond properly to this call, as seen below.
+
+```
+pi@raspberrypi ~ $ echo -n "devs" | netcat W.X.Y.Z 4028
+STATUS=E,When=1517454313,Code=10,Msg=No ,Description=bmminer 1.0.0|
+```
+
+The ```Code=10``` above means that the AntMiner S9 fork of CGMiner is returning _No Devices_ when queried:
+
+https://github.com/ckolivas/cgminer/blob/master/api.c#L314
+
+Until / unless this is fixed, AntMiner S9 ASICs will continue to have issues with any monitoring systems that use the _DEVS_ RPC API call, including MultiMiner.
+
 ### MinePeon
 
 1. Access the MinePeon admin website
